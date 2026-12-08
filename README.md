@@ -1,60 +1,52 @@
-<h2 align="center">Hello World, I'm Samuel 👋</h2>
+<div align="center">
 
-<p align="center"><b>I build AI systems, applications and games</b><br/>Computer Engineering student in Brazil</p>
+# Samuel Pedroso
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Samuelpedroso-dev&show_icons=true&hide_border=true&bg_color=161b22&title_color=A371F7&icon_color=58A6FF&text_color=c9d1d9&ring_color=A371F7&count_private=true&rank_icon=github&border_radius=10&custom_title=Samuel's%20GitHub%20Stats" alt="GitHub stats" />
-  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samuelpedroso-dev&layout=compact&hide_border=true&bg_color=161b22&title_color=A371F7&text_color=c9d1d9&border_radius=10&langs_count=6" alt="Most used languages" />
-</p>
+**AI Builder · Machine Learning · Writer**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,flutter,dart,ts,js,unreal,unity,lua,git,vercel&perline=12&theme=dark" alt="Tech stack" />
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/samuelpedroso"><img src="https://img.shields.io/badge/in-LinkedIn-161b22?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:samuelpedroso.dev@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://samuelpedroso-dev.github.io/minit2i/"><img src="https://img.shields.io/badge/Try%20MiniT2I-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Try MiniT2I" /></a>
-  <a href="https://molgpt.vercel.app"><img src="https://img.shields.io/badge/Try%20MolGPT-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Try MolGPT" /></a>
-  <a href="https://slink-io.vercel.app"><img src="https://img.shields.io/badge/Play%20Slink.io-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Slink.io" /></a>
-  <img src="https://img.shields.io/github/followers/Samuelpedroso-dev?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=161b22&color=A371F7" alt="Followers" />
-</p>
+I train AI models from scratch and ship them to the browser, from image diffusion to molecule generation.
 
 <br/>
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
+<a href="https://linkedin.com/in/samuelpedroso"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
+<a href="mailto:samuelpedroso.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>
+<a href="https://samuelpedroso-dev.github.io/starry/"><img src="https://img.shields.io/badge/Try%20Starry-0a0a0a?style=for-the-badge&logo=github&logoColor=D4AF37" alt="Try Starry" /></a>
+<a href="https://molgpt.vercel.app"><img src="https://img.shields.io/badge/Try%20MolGPT-0a0a0a?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Try MolGPT" /></a>
 
-### 👨‍💻 About me
-
-I build products where artificial intelligence meets everyday use, owning every layer from the model to the interface.
-
-My philosophy is simple. **Work so you don't have to work.** Every system I create exists to remove effort and multiply leverage.
-
-📍 Brazil<br/>
-✍️ Writing my first book
-
-</td>
-<td width="50%" valign="top">
-
-### 🔭 Currently building
-
-🎨 **[MiniT2I](https://github.com/Samuelpedroso-dev/minit2i)**, text to image model trained from scratch, runs in the browser<br/>
-🧪 **[MolGPT](https://github.com/Samuelpedroso-dev/molgpt)**, a small GPT that writes molecules<br/>
-🧬 **[Biocomputing](https://github.com/Samuelpedroso-dev/ppi-disjoint)**, protein interaction AI<br/>
-🧠 **Quant AI**, financial prediction models<br/>
-🧠 **Trackmania AI**, reinforcement learning<br/>
-🦖 **[Neural Dino](https://github.com/Samuelpedroso-dev/neural-dino)**, neuroevolution plays the Chrome dino game<br/>
-📱 **Anoniko**, anonymous messaging app<br/>
-⚙️ **[Nyx](https://github.com/Samuelpedroso-dev/nyx)**, my own language, compiles to C<br/>
-🎮 **[Slink.io](https://slink-io.vercel.app)**, browser arcade game<br/>
-🎮 **Genshin Project**, Minecraft Bedrock world
-
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:A371F7&height=90&section=footer" width="100%" />
+## Featured work
+
+| Project | What it is | Try it |
+|---|---|---|
+| **[Starry](https://github.com/Samuelpedroso-dev/starry)** | A 120 million parameter text to image Diffusion Transformer trained from zero on free GPUs. Inference runs in your browser through WebGPU, with no server. | [Live demo](https://samuelpedroso-dev.github.io/starry/) |
+| **[MolGPT](https://github.com/Samuelpedroso-dev/molgpt)** | A small GPT that writes molecules as SMILES, plus screening models for synthesizability, toxicity and affinity. Every number is measured on held out data. | [Live demo](https://molgpt.vercel.app) |
+| **[Bible Translation Assistant](https://github.com/Samuelpedroso-dev/bible-translation-assistant)** | NLLB fine tuned for languages that only have the New Testament. Dinka went from 18.2 to 49.5 chrF++ on held out verses. | [Live page](https://samuelpedroso-dev.github.io/bible-translation-assistant/) |
+| **[ppi disjoint](https://github.com/Samuelpedroso-dev/ppi-disjoint)** | A protein protein interaction classifier on frozen ESM2, evaluated with a protein disjoint split so it cannot memorize. | [Notebook](https://github.com/Samuelpedroso-dev/ppi-disjoint) |
+| **[Neural Dino](https://github.com/Samuelpedroso-dev/neural-dino)** and **[Neural Bird](https://github.com/Samuelpedroso-dev/neural-bird)** | Neural networks that teach themselves to play a game through neuroevolution, trained live in the browser. | [Dino](https://samuelpedroso-dev.github.io/neural-dino/) · [Bird](https://samuelpedroso-dev.github.io/neural-bird/) |
+| **[Nyx](https://github.com/Samuelpedroso-dev/nyx)** | A statically typed systems language that compiles to C, about 60 times faster than Python on recursive Fibonacci. | [Repository](https://github.com/Samuelpedroso-dev/nyx) |
+| **[Tecla Certa](https://github.com/Samuelpedroso-dev/teclacerta)** | A browser extension that turns YouTube piano tutorials into a scored game, listening through your microphone. | [Website](https://teclacerta.vercel.app) |
+| **[Slink.io](https://github.com/Samuelpedroso-dev/slink-io)** | A fast arcade game for the browser with coins, gems, a shop and missions. | [Play](https://slink-io.vercel.app) |
+
+<br/>
+
+## What I focus on
+
+Training models from scratch, measuring them honestly and putting them in front of people as a real product. I care about held out evaluation, small models that run on the user's own device and clear write ups of what works and what does not.
+
+Also in progress are reinforcement learning agents, financial prediction models and my first book.
+
+<br/>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Samuelpedroso-dev&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=D4AF37&icon_color=D4AF37&text_color=c9d1d9&ring_color=D4AF37&count_private=true&rank_icon=github&border_radius=10&custom_title=GitHub%20Stats" alt="GitHub stats" />
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samuelpedroso-dev&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=D4AF37&text_color=c9d1d9&border_radius=10&langs_count=6" alt="Most used languages" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=py,pytorch,js,ts,cpp,flutter,dart,git,vercel&perline=9&theme=dark" alt="Tech stack" />
+
+</div>
