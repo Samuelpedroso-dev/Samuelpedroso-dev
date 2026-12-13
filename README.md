@@ -8,6 +8,7 @@ I train AI models from scratch and ship them to the browser, from image diffusio
 
 <br/>
 
+<a href="https://portfolio-neovim-samuel-pedroso.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/samuelpedroso"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
 <a href="mailto:samuelpedroso.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>
 <a href="https://samuelpedroso-dev.github.io/starry/"><img src="https://img.shields.io/badge/Try%20Starry-0a0a0a?style=for-the-badge&logo=github&logoColor=D4AF37" alt="Try Starry" /></a>
